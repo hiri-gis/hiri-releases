@@ -1,4 +1,4 @@
-# Hiri Scene
+# Hiri
 
 A free app for earth-observation analysis that runs on your own machine: land cover, vegetation, water, fire,
 growing-season timing and terrain, computed from satellite imagery it fetches itself.
